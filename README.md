@@ -1,0 +1,1 @@
+# -python-program-to-delete-a-number-in-a-list-using-index
